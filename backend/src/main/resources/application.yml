@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: audio-transcription-service
+
+gemini:
+  api:
+    key: ${GEMINI_API_KEY}
+    url: https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:streamGenerateContent
+
+logging:
+  level:
+    com.prepxl: DEBUG
+    org.springframework.web: INFO
